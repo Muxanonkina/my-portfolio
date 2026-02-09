@@ -1,0 +1,12 @@
+# Зависимости (игнорируем во всех папках)
+node_modules/
+**/node_modules/
+
+# Сборки
+dist/
+build/
+
+# Переменные среды (там пароли!)
+.env
+.env.local
+.DS_Store
