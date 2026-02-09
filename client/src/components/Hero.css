@@ -1,0 +1,126 @@
+.hero-container {
+  width: 100%;
+  min-height: 100vh; /* На весь экран */
+  background-color: #0a0a0a; /* Почти черный фон */
+  color: white;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  padding-top: 70px; /* Отступ под шапку */
+}
+
+.hero-content {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  width: 100%;
+  max-width: 1200px; /* Ограничиваем ширину контента */
+  padding: 0 40px;
+  flex-wrap: wrap; /* Чтобы на мобилках переносилось */
+}
+
+/* --- Текстовая часть --- */
+.hero-text {
+  flex: 1;
+  min-width: 300px;
+}
+
+.hero-text h1 {
+  font-size: 3.5rem; /* Крупный шрифт */
+  line-height: 1.1;
+  font-weight: 800;
+  margin-bottom: 20px;
+}
+
+.hero-description {
+  font-size: 1.1rem;
+  color: #a1a1a1; /* Серый текст как на фото */
+  max-width: 500px;
+  margin-bottom: 40px;
+  line-height: 1.6;
+}
+
+/* --- Кнопка (Свечение) --- */
+.cta-button {
+  display: inline-block;
+  background-color: #4caf50; /* Зеленый цвет */
+  color: white;
+  padding: 15px 35px;
+  font-size: 1rem;
+  font-weight: bold;
+  text-decoration: none;
+  border-radius: 8px; /* Скругленные углы */
+  transition: transform 0.2s, box-shadow 0.2s;
+  
+  /* Эффект свечения (как на картинке) */
+  box-shadow: 0 0 20px rgba(76, 175, 80, 0.4); 
+}
+
+.cta-button:hover {
+  background-color: #43a047;
+  transform: translateY(-2px);
+  box-shadow: 0 0 30px rgba(76, 175, 80, 0.6);
+}
+
+/* --- Блок "Worked with" --- */
+.worked-with {
+  margin-top: 60px;
+}
+
+.worked-with span {
+  display: block;
+  font-size: 0.9rem;
+  color: #666;
+  margin-bottom: 15px;
+}
+
+.logos {
+  display: flex;
+  gap: 20px;
+  opacity: 0.4; /* Логотипы должны быть тусклыми */
+}
+
+.logo-placeholder {
+  font-weight: bold;
+  font-size: 1.2rem;
+  /* В будущем заменим на <img src="logo.png" /> */
+}
+
+/* --- Правая часть: Круглое фото --- */
+.hero-image-wrapper {
+  flex: 1;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  min-width: 300px;
+}
+
+.hero-img {
+  width: 400px;
+  height: 400px;
+  object-fit: cover; /* Чтобы фото не сплющилось */
+  border-radius: 50%; /* Делает круг */
+  border: 4px solid #1f1f1f; /* Небольшая рамка */
+}
+
+/* Адаптив для телефонов */
+@media (max-width: 768px) {
+  .hero-content {
+    flex-direction: column-reverse; /* Фото сверху, текст снизу */
+    text-align: center;
+    gap: 40px;
+  }
+  
+  .hero-img {
+    width: 280px;
+    height: 280px;
+  }
+  
+  .hero-description {
+    margin: 0 auto 30px auto;
+  }
+  
+  .logos {
+    justify-content: center;
+  }
+}
