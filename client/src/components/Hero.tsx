@@ -1,6 +1,6 @@
 import React from 'react';
 import './Hero.css';
-
+import portfolioImg from'../assets/portfolio_img.jpg'; // Замените на путь к вашему изображению
 const Hero: React.FC = () => {
   return (
     <section className="hero-container" id="hero">
@@ -35,7 +35,7 @@ const Hero: React.FC = () => {
         <div className="hero-image-wrapper">
           {/* ЗАМЕНИТЕ src НА ПУТЬ К ВАШЕМУ ФОТО */}
           <img 
-            src="https://images.unsplash.com/photo-1507003211169-0a1dd7228f2d?fit=crop&w=800&q=80" 
+            src={portfolioImg} 
             alt="Mukhriddin" 
             className="hero-img" 
           />
